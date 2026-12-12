@@ -1,0 +1,19 @@
+{
+  "name": "parcel-tracker-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API for the Parcel Tracker courier application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --env-file=.env server.js",
+    "dev": "node --watch --env-file=.env server.js",
+    "seed": "node --env-file=.env seed.js"
+  },
+  "engines": {
+    "node": ">=20.6"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0"
+  }
+}
