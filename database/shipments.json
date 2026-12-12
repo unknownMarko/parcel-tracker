@@ -1,0 +1,74 @@
+[
+  {
+    "tracking_number": "PKG1001",
+    "recipient_name": "Jana Nováková",
+    "destination_city": "Bratislava",
+    "weight_kg": 2.4,
+    "status": "in_transit",
+    "courier_id": 101,
+    "description": "Laptop in the original box, fragile, handle with care"
+  },
+  {
+    "tracking_number": "PKG1002",
+    "recipient_name": "Michal Kráľ",
+    "destination_city": "Trnava",
+    "weight_kg": 0.8,
+    "status": "delivered",
+    "courier_id": 102,
+    "description": "Two paperback books wrapped in bubble foil"
+  },
+  {
+    "tracking_number": "PKG1003",
+    "recipient_name": "Zuzana Hudáková",
+    "destination_city": "Bratislava",
+    "weight_kg": 1.2,
+    "status": "created",
+    "courier_id": 103,
+    "description": "Birthday flowers and a box of chocolates, deliver before 6 pm"
+  },
+  {
+    "tracking_number": "PKG1004",
+    "recipient_name": "Róbert Takáč",
+    "destination_city": "Žilina",
+    "weight_kg": 12.5,
+    "status": "in_transit",
+    "courier_id": 104,
+    "description": "Car spare parts, brake discs, heavy, keep upright"
+  },
+  {
+    "tracking_number": "PKG1005",
+    "recipient_name": "Katarína Mlynárová",
+    "destination_city": "Košice",
+    "weight_kg": 3.1,
+    "status": "returned",
+    "courier_id": 105,
+    "description": "Winter jacket returned by the customer, wrong size"
+  },
+  {
+    "tracking_number": "PKG1006",
+    "recipient_name": "Andrej Polák",
+    "destination_city": "Martin",
+    "weight_kg": 7.9,
+    "status": "created",
+    "courier_id": 104,
+    "description": "Coffee machine with fragile glass parts, this side up"
+  },
+  {
+    "tracking_number": "PKG1007",
+    "recipient_name": "Simona Bartová",
+    "destination_city": "Prešov",
+    "weight_kg": 0.4,
+    "status": "delivered",
+    "courier_id": 105,
+    "description": "Mobile phone charger and cable in a small envelope"
+  },
+  {
+    "tracking_number": "PKG1008",
+    "recipient_name": "Jakub Varga",
+    "destination_city": "Bratislava",
+    "weight_kg": 18,
+    "status": "in_transit",
+    "courier_id": 101,
+    "description": "Office chair in a flat pack, two boxes"
+  }
+]

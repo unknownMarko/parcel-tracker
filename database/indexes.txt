@@ -1,0 +1,1 @@
+db.shipments.createIndex({ description: "text", destination_city: "text", recipient_name: "text" })
