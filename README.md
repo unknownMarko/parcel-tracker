@@ -14,7 +14,7 @@
 - **Database:** MongoDB Atlas (free M0 cluster), database `courier`
 - **Backend:** Node.js, Express 5, MongoDB Node.js Driver
 - **Client:** React 19, Vite, TypeScript, shadcn/ui (Tailwind CSS v4), React Router
-- **API testing tool:** Postman
+- **API testing tool:** curl
 
 ## 3. Data model
 
