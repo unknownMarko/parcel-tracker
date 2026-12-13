@@ -4,3 +4,4 @@ docs/
 dist/
 .claude/
 *.zip
+testing/
