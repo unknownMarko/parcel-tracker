@@ -2,13 +2,11 @@
 
 ## 1. Student and project
 
-| | |
-|---|---|
-| Student ID | A26398 |
-| Name | Marko Adámek |
-| Project title | Parcel Tracker |
-| Description | Web application for managing courier shipments, searching by description, city or recipient, and viewing the assigned courier. |
-| Repository | https://github.com/unknownMarko/parcel-tracker |
+- **Student ID:** A26398
+- **Name:** Marko Adámek
+- **Project title:** Parcel Tracker
+- **Description:** Web application for managing courier shipments, searching by description, city or recipient, and viewing the assigned courier.
+- **Repository:** https://github.com/unknownMarko/parcel-tracker
 
 ## 2. Technology stack
 
