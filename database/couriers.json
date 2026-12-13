@@ -1,7 +1,52 @@
 [
-  { "courier_id": 101, "name": "Peter Kováč", "phone": "+421 900 100 101", "vehicle": "van", "region": "Bratislava Region" },
-  { "courier_id": 102, "name": "Lucia Horváthová", "phone": "+421 900 100 102", "vehicle": "car", "region": "Western Slovakia" },
-  { "courier_id": 103, "name": "Martin Novák", "phone": "+421 900 100 103", "vehicle": "bike", "region": "Bratislava Old Town" },
-  { "courier_id": 104, "name": "Eva Šimková", "phone": "+421 900 100 104", "vehicle": "van", "region": "Northern Slovakia" },
-  { "courier_id": 105, "name": "Tomáš Baláž", "phone": "+421 900 100 105", "vehicle": "van", "region": "Eastern Slovakia" }
+  {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11ca"
+    },
+    "courier_id": 101,
+    "name": "Peter Kováč",
+    "phone": "+421 900 100 101",
+    "vehicle": "van",
+    "region": "Bratislava Region"
+  },
+  {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11cb"
+    },
+    "courier_id": 102,
+    "name": "Lucia Horváthová",
+    "phone": "+421 900 100 102",
+    "vehicle": "car",
+    "region": "Western Slovakia"
+  },
+  {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11cc"
+    },
+    "courier_id": 103,
+    "name": "Martin Novák",
+    "phone": "+421 900 100 103",
+    "vehicle": "bike",
+    "region": "Bratislava Old Town"
+  },
+  {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11cd"
+    },
+    "courier_id": 104,
+    "name": "Eva Šimková",
+    "phone": "+421 900 100 104",
+    "vehicle": "van",
+    "region": "Northern Slovakia"
+  },
+  {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11ce"
+    },
+    "courier_id": 105,
+    "name": "Tomáš Baláž",
+    "phone": "+421 900 100 105",
+    "vehicle": "van",
+    "region": "Eastern Slovakia"
+  }
 ]

@@ -1,5 +1,8 @@
 [
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11cf"
+    },
     "tracking_number": "PKG1001",
     "recipient_name": "Jana Nováková",
     "destination_city": "Bratislava",
@@ -9,6 +12,9 @@
     "description": "Laptop in the original box, fragile, handle with care"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d0"
+    },
     "tracking_number": "PKG1002",
     "recipient_name": "Michal Kráľ",
     "destination_city": "Trnava",
@@ -18,6 +24,9 @@
     "description": "Two paperback books wrapped in bubble foil"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d1"
+    },
     "tracking_number": "PKG1003",
     "recipient_name": "Zuzana Hudáková",
     "destination_city": "Bratislava",
@@ -27,6 +36,9 @@
     "description": "Birthday flowers and a box of chocolates, deliver before 6 pm"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d2"
+    },
     "tracking_number": "PKG1004",
     "recipient_name": "Róbert Takáč",
     "destination_city": "Žilina",
@@ -36,6 +48,9 @@
     "description": "Car spare parts, brake discs, heavy, keep upright"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d3"
+    },
     "tracking_number": "PKG1005",
     "recipient_name": "Katarína Mlynárová",
     "destination_city": "Košice",
@@ -45,6 +60,9 @@
     "description": "Winter jacket returned by the customer, wrong size"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d4"
+    },
     "tracking_number": "PKG1006",
     "recipient_name": "Andrej Polák",
     "destination_city": "Martin",
@@ -54,6 +72,9 @@
     "description": "Coffee machine with fragile glass parts, this side up"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d5"
+    },
     "tracking_number": "PKG1007",
     "recipient_name": "Simona Bartová",
     "destination_city": "Prešov",
@@ -63,6 +84,9 @@
     "description": "Mobile phone charger and cable in a small envelope"
   },
   {
+    "_id": {
+      "$oid": "6b1e91b649c94fa370cb11d6"
+    },
     "tracking_number": "PKG1008",
     "recipient_name": "Jakub Varga",
     "destination_city": "Bratislava",
